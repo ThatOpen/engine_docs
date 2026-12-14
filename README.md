@@ -1,3 +1,5 @@
+> **Archived.** These docs are no longer maintained. All documentation now lives in [platform-docs](https://github.com/ThatOpen/platform-docs).
+
 <p align="center">
   <a href="https://thatopen.com/">TOC</a>
   |
